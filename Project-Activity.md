@@ -1,4 +1,4 @@
-# Team Meetings
+## Team Meetings
 
 Meeting with Toyota – August 31, 2017 – 3 hours – All members present
 
