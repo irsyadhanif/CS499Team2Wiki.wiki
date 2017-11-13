@@ -1,1 +1,0 @@
-[Project Planning Assignment](https://github.com/irsyadhanif/CS499Team2Wiki/blob/master/Team%202%20Project%20Planning%20Assignment.pdf)
