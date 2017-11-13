@@ -1,1 +1,1 @@
-[Project Planning Assignment - click here to download](files/Team 2 Project Planning Assignment.pdf "Project Planning PDF")
+[Project Planning Assignment](files/Team 2 Project Planning Assignment.pdf)
